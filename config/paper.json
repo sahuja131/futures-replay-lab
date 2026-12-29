@@ -1,0 +1,27 @@
+{
+  "mode": "PAPER",
+  "account_id": "SYNTHETIC-PAPER-ACCOUNT",
+  "allowed_account_ids": [
+    "SYNTHETIC-PAPER-ACCOUNT"
+  ],
+  "starting_balance": 50000,
+  "symbols": {
+    "MNQ": {
+      "tick_size": 0.25,
+      "tick_value": 0.5,
+      "point_value": 2.0
+    }
+  },
+  "risk": {
+    "daily_loss_limit": 200,
+    "max_order_quantity": 5,
+    "max_position_quantity": 5,
+    "max_orders_per_minute": 20,
+    "stale_after_seconds": 30
+  },
+  "execution": {
+    "slippage_ticks": 1,
+    "commission_per_contract_side": 0.37,
+    "max_fill_quantity_per_tick": 1
+  }
+}
